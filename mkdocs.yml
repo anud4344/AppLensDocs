@@ -1,1 +1,8 @@
 site_name: AppLens Documentation
+repo_url: https://github.com/applens-dev/applens-docs
+repo_name: applens-docs
+
+nav:
+  - Home: index.md
+  - Schemas:
+      - Graph Metadata: schemas/graph-metadata.md

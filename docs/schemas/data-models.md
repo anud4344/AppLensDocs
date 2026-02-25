@@ -8,11 +8,11 @@
 
 - [Entity](#entity)
   - [Vulnerability](#vulnerability)
-- [DTOs - Cisco PSIRT](#dtos---cisco-psirt)
+- [DTOs - Cisco PSIRT](#dtos-cisco-psirt)
   - [CiscoOAuthResponse](#ciscooauthresponse)
   - [CiscoPsirtResponse](#ciscopsirtresponse)
   - [CiscoPsirtAdvisory](#ciscopsirtadvisory)
-- [DTOs - CISA KEV](#dtos---cisa-kev)
+- [DTOs - CISA KEV](#dtos-cisa-kev)
   - [CisaKevResponse](#cisakevresponse)
   - [CisaKevVulnerability](#cisakevvulnerability)
 
@@ -20,7 +20,7 @@
 
 ## Entity
 
-### `Vulnerability`
+### Vulnerability
 
 > `com.applens.api.model` | Table: `vulnerabilities`
 
@@ -66,7 +66,7 @@ The core JPA entity representing a normalized vulnerability record persisted to 
 
 ---
 
-## DTOs - Cisco PSIRT
+## DTOs: Cisco PSIRT
 
 ### `CiscoOAuthResponse`
 
@@ -113,7 +113,7 @@ A single Cisco PSIRT security advisory.
 
 ---
 
-## DTOs - CISA KEV
+## DTOs: CISA KEV
 
 ### `CisaKevResponse`
 

@@ -6,3 +6,6 @@ nav:
   - Home: index.md
   - Schemas:
       - Graph Metadata: schemas/graph-metadata.md
+      - Vulnerability Entity: schemas/data-models.md#vulnerability
+      - Cisco PSIRT DTOs: schemas/data-models.md#dtos---cisco-psirt
+      - CISA KEV DTOs: schemas/data-models.md#dtos---cisa-kev
